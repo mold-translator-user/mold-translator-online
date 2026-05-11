@@ -1,0 +1,3988 @@
+{
+  "metadata": {
+    "name": "模具行业术语库",
+    "version": "1.0",
+    "created": "2026-04-28",
+    "updated": "2026-05-11",
+    "count": 568,
+    "description": "中泰股份模具行业专用中英对照术语库"
+  },
+  "terms": [
+    {
+      "id": 1,
+      "zh": "误检支架",
+      "en": "sesnor bracket",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 2,
+      "zh": "对顶块",
+      "en": "striker pin",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 3,
+      "zh": "浮料杆",
+      "en": "lifter pin",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 4,
+      "zh": "平衡块",
+      "en": "balancer",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 5,
+      "zh": "基准孔",
+      "en": "datum hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 6,
+      "zh": "成型刀口",
+      "en": "form steel",
+      "category": "成型件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 7,
+      "zh": "下模导套座子",
+      "en": "lower die guide bushing block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 8,
+      "zh": "塞打",
+      "en": "spool",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 9,
+      "zh": "限位块",
+      "en": "stop block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 10,
+      "zh": "固定导尺",
+      "en": "fixed guide rail",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 11,
+      "zh": "抬料挡板",
+      "en": "lifter shelf",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 12,
+      "zh": "可调导尺",
+      "en": "adjustable guide rail",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 13,
+      "zh": "抬料板",
+      "en": "lifter plate",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 14,
+      "zh": "储运块",
+      "en": "storage block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 15,
+      "zh": "防护架",
+      "en": "guard bracket",
+      "category": "安全件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 16,
+      "zh": "产品漏斗",
+      "en": "part chute",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 17,
+      "zh": "码模槽",
+      "en": "clamp slot",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 18,
+      "zh": "滑块驱动座子",
+      "en": "cam driver",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 19,
+      "zh": "V型驱动块",
+      "en": "V guide block",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 20,
+      "zh": "靠键",
+      "en": "key",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 21,
+      "zh": "吊钩",
+      "en": "lifter hook",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 22,
+      "zh": "钢链",
+      "en": "chain",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 23,
+      "zh": "外导柱",
+      "en": "outer guide pin",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 24,
+      "zh": "内导柱",
+      "en": "inner guide pin",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 25,
+      "zh": "分离冲头",
+      "en": "separation punch",
+      "category": "冲头",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 26,
+      "zh": "导柱压块",
+      "en": "guide pin keeper",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 27,
+      "zh": "氮气弹簧",
+      "en": "gas spring",
+      "category": "弹性件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 28,
+      "zh": "切边冲头",
+      "en": "trim punch",
+      "category": "冲头",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 29,
+      "zh": "双层挂钩",
+      "en": "pad retainer",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 30,
+      "zh": "快换字码",
+      "en": "quick change stamp",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 31,
+      "zh": "脱料板",
+      "en": "stripper plate",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 32,
+      "zh": "起吊牙",
+      "en": "lifting hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 33,
+      "zh": "侧吊牙",
+      "en": "side lifting hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 34,
+      "zh": "缓冲尤利胶",
+      "en": "urethane",
+      "category": "弹性件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 35,
+      "zh": "L型压块",
+      "en": "L-shape keeper",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 36,
+      "zh": "安全挡板",
+      "en": "guard plate",
+      "category": "安全件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 37,
+      "zh": "码蹄铁",
+      "en": "U-shape clamper",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 38,
+      "zh": "脱料板镶件",
+      "en": "pad insert",
+      "category": "镶件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 39,
+      "zh": "废料顶针",
+      "en": "scrap ejector",
+      "category": "顶出件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 40,
+      "zh": "内限位块",
+      "en": "inner bottom block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 41,
+      "zh": "T型槽",
+      "en": "T slot",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 42,
+      "zh": "上台面",
+      "en": "ram",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 43,
+      "zh": "上托板",
+      "en": "upper base plate",
+      "category": "板件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 44,
+      "zh": "模具固定块",
+      "en": "transportation plate",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 45,
+      "zh": "上垫脚块",
+      "en": "upper parallel",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 46,
+      "zh": "垫板",
+      "en": "backing plate",
+      "category": "板件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 47,
+      "zh": "上模座",
+      "en": "upper die set",
+      "category": "模座",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 48,
+      "zh": "外限位块",
+      "en": "stop block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 49,
+      "zh": "夹板",
+      "en": "retainer plate",
+      "category": "板件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 50,
+      "zh": "切边孔",
+      "en": "scrap hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 51,
+      "zh": "废料漏斗",
+      "en": "scrap chute",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 52,
+      "zh": "中泰铭牌",
+      "en": "Vision's name plate",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 53,
+      "zh": "客户铭牌",
+      "en": "Client's name plate",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 54,
+      "zh": "下台面",
+      "en": "bolster",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 55,
+      "zh": "下托板",
+      "en": "lower base plate",
+      "category": "板件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 56,
+      "zh": "侧吊牙",
+      "en": "side lifting hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 57,
+      "zh": "下模座",
+      "en": "lower die set",
+      "category": "模座",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 58,
+      "zh": "弹簧",
+      "en": "spring",
+      "category": "弹性件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 59,
+      "zh": "顶针",
+      "en": "ejector pin",
+      "category": "顶出件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 60,
+      "zh": "插针",
+      "en": "pilot pin",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 61,
+      "zh": "插针过孔",
+      "en": "pilot pin clearance hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 62,
+      "zh": "管位",
+      "en": "locator",
+      "category": "定位件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 63,
+      "zh": "凸模",
+      "en": "draw post",
+      "category": "成型件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 64,
+      "zh": "压边圈",
+      "en": "blank holder",
+      "category": "成型件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 65,
+      "zh": "切边镶块",
+      "en": "trim steel",
+      "category": "镶件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 66,
+      "zh": "V型驱动块",
+      "en": "V-guide driver",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 67,
+      "zh": "驱动座",
+      "en": "driver",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 68,
+      "zh": "浮块",
+      "en": "lifter",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 69,
+      "zh": "字印对顶",
+      "en": "stamp anvil",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 70,
+      "zh": "压料板",
+      "en": "retainer",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 71,
+      "zh": "氮气控制表",
+      "en": "gas spring panel",
+      "category": "气动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 72,
+      "zh": "震动漏斗",
+      "en": "shaker chute",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 73,
+      "zh": "对顶氮气",
+      "en": "striking gas spring",
+      "category": "气动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 74,
+      "zh": "V型导向块",
+      "en": "V guide block",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 75,
+      "zh": "压料块",
+      "en": "outer stop block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 76,
+      "zh": "外限位",
+      "en": "outer stop block",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 77,
+      "zh": "快抽字印",
+      "en": "quick change stamp",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 78,
+      "zh": "塞打",
+      "en": "spool",
+      "category": "标准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 79,
+      "zh": "柱塞",
+      "en": "plunger",
+      "category": "液压件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 80,
+      "zh": "凹模",
+      "en": "female die",
+      "category": "成型件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 81,
+      "zh": "基准面",
+      "en": "datum surface",
+      "category": "基准件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 82,
+      "zh": "漏水孔",
+      "en": "drain hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 83,
+      "zh": "L型压块",
+      "en": "L shape keeper",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 84,
+      "zh": "滑块座子",
+      "en": "driver block",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 85,
+      "zh": "快速对模孔",
+      "en": "quick die change hole",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 86,
+      "zh": "吊耳",
+      "en": "lift lug",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 87,
+      "zh": "吊棒",
+      "en": "lift pin",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 88,
+      "zh": "产品编号",
+      "en": "part number",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 89,
+      "zh": "吊模杆放置架",
+      "en": "lift pin storage bracket",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 90,
+      "zh": "中心标示",
+      "en": "center marker",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 91,
+      "zh": "定位键",
+      "en": "locator key",
+      "category": "定位件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 92,
+      "zh": "驱动块",
+      "en": "driver",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 93,
+      "zh": "滑块回程氮气",
+      "en": "cam return gas spring",
+      "category": "气动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 94,
+      "zh": "成型镶块",
+      "en": "form steel",
+      "category": "镶件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 95,
+      "zh": "滑块",
+      "en": "cam",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 96,
+      "zh": "滑块压板",
+      "en": "cam keeper",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 97,
+      "zh": "成型公",
+      "en": "form steel",
+      "category": "成型件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 98,
+      "zh": "氮气对顶",
+      "en": "gas spring striker block",
+      "category": "气动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 99,
+      "zh": "滑车导板",
+      "en": "cam guide plate",
+      "category": "导向件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 100,
+      "zh": "滑车",
+      "en": "double action cam",
+      "category": "驱动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 101,
+      "zh": "滑车回程氮气",
+      "en": "return gas spring",
+      "category": "气动件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 102,
+      "zh": "强制回位",
+      "en": "positive returner",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 103,
+      "zh": "驱动耐磨板",
+      "en": "driver wear plate",
+      "category": "耐磨件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 104,
+      "zh": "延时耐磨片",
+      "en": "dwell plate",
+      "category": "耐磨件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 105,
+      "zh": "工序号",
+      "en": "operation number",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 106,
+      "zh": "工序名称",
+      "en": "operation name",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 107,
+      "zh": "上模重量",
+      "en": "upper die weight",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 108,
+      "zh": "送料方向",
+      "en": "feeding direction",
+      "category": "标识件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 109,
+      "zh": "模具固定",
+      "en": "transportation plate",
+      "category": "结构件",
+      "source": "VT-WI-QD-005"
+    },
+    {
+      "id": 110,
+      "zh": "模具",
+      "en": "mold / die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 111,
+      "zh": "冲压模",
+      "en": "stamping die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 112,
+      "zh": "注塑模",
+      "en": "injection mold",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 113,
+      "zh": "压铸模",
+      "en": "die casting mold",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 114,
+      "zh": "连续模",
+      "en": "progressive die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 115,
+      "zh": "单工序模",
+      "en": "single operation die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 116,
+      "zh": "复合模",
+      "en": "compound die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 117,
+      "zh": "拉伸模",
+      "en": "drawing die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 118,
+      "zh": "弯曲模",
+      "en": "bending die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 119,
+      "zh": "落料模",
+      "en": "blanking die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 120,
+      "zh": "冲孔模",
+      "en": "punching die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 121,
+      "zh": "修边模",
+      "en": "trimming die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 122,
+      "zh": "整形模",
+      "en": "restrike die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 123,
+      "zh": "翻边模",
+      "en": "flanging die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 124,
+      "zh": "胀形模",
+      "en": "bulging die",
+      "category": "通用",
+      "source": "通用"
+    },
+    {
+      "id": 125,
+      "zh": "斜楔",
+      "en": "cam wedge",
+      "category": "驱动件",
+      "source": "通用"
+    },
+    {
+      "id": 126,
+      "zh": "落料",
+      "en": "Blanking",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 127,
+      "zh": "修边线",
+      "en": "Trim line",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 128,
+      "zh": "板料",
+      "en": "Blank",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 129,
+      "zh": "中心线",
+      "en": "Center line",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 130,
+      "zh": "拉延",
+      "en": "Draw",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 131,
+      "zh": "坯料线",
+      "en": "Blank line",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 132,
+      "zh": "分模线",
+      "en": "P.O. line",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 133,
+      "zh": "CH孔",
+      "en": "Coordinate hole",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 134,
+      "zh": "到底标记",
+      "en": "Bottom mark",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 135,
+      "zh": "拉延后坯料线",
+      "en": "Blank line after draw",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 136,
+      "zh": "破裂刀",
+      "en": "Split cutter",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 137,
+      "zh": "修边",
+      "en": "Trim",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 138,
+      "zh": "废料",
+      "en": "Scrap",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 139,
+      "zh": "冲孔",
+      "en": "Pierce",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 140,
+      "zh": "机床废料坑",
+      "en": "Trim line",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 141,
+      "zh": "整型",
+      "en": "Restrike",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 142,
+      "zh": "向上翻边",
+      "en": "Flange Up",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 143,
+      "zh": "向下翻边",
+      "en": "Flange Down",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 144,
+      "zh": "定位孔",
+      "en": "Locator hole",
+      "category": "定位件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 145,
+      "zh": "模拟",
+      "en": "Simulate",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 146,
+      "zh": "品质",
+      "en": "Quality",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 147,
+      "zh": "品标",
+      "en": "GD&T==General dimention & tolerance",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 148,
+      "zh": "外板件",
+      "en": "Skin panel",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 149,
+      "zh": "内板件",
+      "en": "Inner panel",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 150,
+      "zh": "起皱",
+      "en": "Wrinkle",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 151,
+      "zh": "开裂",
+      "en": "Split",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 152,
+      "zh": "裂纹",
+      "en": "Crack/Fissure",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 153,
+      "zh": "有限元",
+      "en": "Finite element",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 154,
+      "zh": "网格",
+      "en": "Mesh/Grid",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 155,
+      "zh": "拉延筋",
+      "en": "Draw beads",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 156,
+      "zh": "塌陷",
+      "en": "Collapse/Oil canning",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 157,
+      "zh": "起鼓",
+      "en": "Bulking",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 158,
+      "zh": "翘曲",
+      "en": "Warping",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 159,
+      "zh": "挠度",
+      "en": "Deflection",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 160,
+      "zh": "缺陷",
+      "en": "Defect",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 161,
+      "zh": "工位",
+      "en": "Station/Stage",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 162,
+      "zh": "送料",
+      "en": "Feed",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 163,
+      "zh": "角部",
+      "en": "Corner",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 164,
+      "zh": "圆角",
+      "en": "Radius",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 165,
+      "zh": "C角",
+      "en": "Chamfer",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 166,
+      "zh": "工艺补充面",
+      "en": "Addendum surface",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 167,
+      "zh": "工艺补充",
+      "en": "Process supplement",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 168,
+      "zh": "模面",
+      "en": "Die surface",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 169,
+      "zh": "回弹",
+      "en": "Springback",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 170,
+      "zh": "修改",
+      "en": "Modify",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 171,
+      "zh": "摩擦系数",
+      "en": "friction coefficient /lubricantion",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 172,
+      "zh": "下模镶块",
+      "en": "Lower die",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 173,
+      "zh": "废料刀",
+      "en": "Scrap Cutter",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 174,
+      "zh": "滑料板",
+      "en": "Scrap Chute",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 175,
+      "zh": "导套",
+      "en": "Guide bushing",
+      "category": "导向件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 176,
+      "zh": "导向定位",
+      "en": "Strip guide",
+      "category": "导向件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 177,
+      "zh": "压板",
+      "en": "Clamp/keeper",
+      "category": "板件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 178,
+      "zh": "抬料架",
+      "en": "Lifter",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 179,
+      "zh": "吊耳插销",
+      "en": "Lifting pin/bolt",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 180,
+      "zh": "安全区",
+      "en": "Safety area",
+      "category": "安全件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 181,
+      "zh": "减重孔",
+      "en": "Lightening hole",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 182,
+      "zh": "上模",
+      "en": "Upper die",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 183,
+      "zh": "上模镶块",
+      "en": "Upper steel/ insert",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 184,
+      "zh": "导柱",
+      "en": "Guide post/pin",
+      "category": "导向件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 185,
+      "zh": "限程板",
+      "en": "Retainer hook/plate",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 186,
+      "zh": "卸料板",
+      "en": "Stripper plate / Pad",
+      "category": "板件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 187,
+      "zh": "弹顶销",
+      "en": "Spring ejector",
+      "category": "弹性件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 188,
+      "zh": "拉延模",
+      "en": "Draw die",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 189,
+      "zh": "拉延凸模",
+      "en": "Draw punch/post",
+      "category": "冲头",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 190,
+      "zh": "耐磨板/导板",
+      "en": "Wear/Guide plate",
+      "category": "导向件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 191,
+      "zh": "刃口",
+      "en": "die land",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 193,
+      "zh": "出气孔",
+      "en": "Air vent hole",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 194,
+      "zh": "卸料螺钉（塞打）",
+      "en": "Spool retainer/Retainer bolt",
+      "category": "板件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 195,
+      "zh": "打死块",
+      "en": "Bottom block",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 196,
+      "zh": "铸入式螺牙套",
+      "en": "Eye bolt ring/insert",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 197,
+      "zh": "筋/肋条",
+      "en": "Rib",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 198,
+      "zh": "锻件镶块",
+      "en": "Steel insert",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 199,
+      "zh": "制件托起",
+      "en": "Part lifter",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 200,
+      "zh": "制件定位件",
+      "en": "Part locator/gauge gage",
+      "category": "定位件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 201,
+      "zh": "粗定位",
+      "en": "Rough Gauge",
+      "category": "定位件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 202,
+      "zh": "传感器定位",
+      "en": "Sensor gage",
+      "category": "定位件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 204,
+      "zh": "送料方向箭头",
+      "en": "Feed direction arrow",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 205,
+      "zh": "侧壁",
+      "en": "Side wall",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 206,
+      "zh": "键槽",
+      "en": "Key slot",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 207,
+      "zh": "字码",
+      "en": "Stamping/engraving mark",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 209,
+      "zh": "安全护板",
+      "en": "Guard plate",
+      "category": "安全件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 210,
+      "zh": "铸字",
+      "en": "Casting letter stencil",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 211,
+      "zh": "冲头",
+      "en": "Pierce punch",
+      "category": "冲头",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 212,
+      "zh": "球锁",
+      "en": "Ball locked",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 213,
+      "zh": "冲头固定板",
+      "en": "Punch retainer",
+      "category": "冲头",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 214,
+      "zh": "凹模套",
+      "en": "Button",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 215,
+      "zh": "销钉",
+      "en": "dowel pin",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 216,
+      "zh": "止付螺丝",
+      "en": "set screw",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 217,
+      "zh": "平头螺丝",
+      "en": "flat head screw",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 218,
+      "zh": "内六角螺丝",
+      "en": "socket head screw",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 219,
+      "zh": "塞打螺丝",
+      "en": "spool screw",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 220,
+      "zh": "制件定位销",
+      "en": "Part locator pin",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 221,
+      "zh": "翻边&整型",
+      "en": "Flange&Restrike",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 222,
+      "zh": "侧销",
+      "en": "Side pin",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 223,
+      "zh": "螺纹",
+      "en": "thread",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 224,
+      "zh": "淬火",
+      "en": "harden",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 225,
+      "zh": "铣/加工",
+      "en": "milling",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 226,
+      "zh": "热处理",
+      "en": "heat treatment",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 227,
+      "zh": "铣床",
+      "en": "milling machine",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 228,
+      "zh": "表面热处理",
+      "en": "surface treatment",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 229,
+      "zh": "火焰淬火",
+      "en": "flame hardening",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 230,
+      "zh": "钻床",
+      "en": "drilling machine",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 231,
+      "zh": "整体热处理",
+      "en": "through hardening",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 232,
+      "zh": "预热",
+      "en": "preheat",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 233,
+      "zh": "磨床",
+      "en": "grinder",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 234,
+      "zh": "风磨机",
+      "en": "handgrinder",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 235,
+      "zh": "线切割",
+      "en": "weld cut",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 236,
+      "zh": "硬度",
+      "en": "hardness",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 237,
+      "zh": "激光切割",
+      "en": "laser cut",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 238,
+      "zh": "焊接",
+      "en": "weld",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 239,
+      "zh": "沉头孔/扩孔",
+      "en": "counter bore",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 240,
+      "zh": "生产",
+      "en": "produce",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 241,
+      "zh": "主冲床",
+      "en": "main press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 242,
+      "zh": "灰铁",
+      "en": "gray cast iron",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 243,
+      "zh": "生产冲床",
+      "en": "production press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 244,
+      "zh": "替换冲床",
+      "en": "alternative press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 245,
+      "zh": "球铁",
+      "en": "nodular cast iron",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 246,
+      "zh": "机械冲床",
+      "en": "mechanical press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 247,
+      "zh": "油/液压冲床",
+      "en": "hydraulic press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 248,
+      "zh": "机床参数",
+      "en": "press parameter",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 249,
+      "zh": "冲床滑块",
+      "en": "press slide/ram",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 250,
+      "zh": "石墨",
+      "en": "graphite",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 251,
+      "zh": "冲床工作台",
+      "en": "press bolster",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 252,
+      "zh": "铜加石墨",
+      "en": "bronze with graphite",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 253,
+      "zh": "滑块行程",
+      "en": "slide stroke",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 254,
+      "zh": "聚氨酯",
+      "en": "urethane",
+      "category": "弹性件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 255,
+      "zh": "高产量模具",
+      "en": "high production die",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 256,
+      "zh": "铸钢",
+      "en": "cast steel",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 257,
+      "zh": "低产量模具",
+      "en": "lower production die",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 258,
+      "zh": "螺旋弹簧",
+      "en": "coil spring",
+      "category": "弹性件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 259,
+      "zh": "真空吸盘",
+      "en": "vacuum cup",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 260,
+      "zh": "磁铁",
+      "en": "magnet",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 261,
+      "zh": "机器人",
+      "en": "robot",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 262,
+      "zh": "网板",
+      "en": "emboss plate",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 263,
+      "zh": "间隙",
+      "en": "clearance",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 264,
+      "zh": "公差",
+      "en": "tolerance",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 265,
+      "zh": "缝隙",
+      "en": "gap",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 266,
+      "zh": "垫片",
+      "en": "shim",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 267,
+      "zh": "窄缝",
+      "en": "narrow area",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 268,
+      "zh": "垫圈",
+      "en": "washer",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 269,
+      "zh": "避位",
+      "en": "relief",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 270,
+      "zh": "飞模/蓝丹",
+      "en": "spotting",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 271,
+      "zh": "挖空",
+      "en": "pocket",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 272,
+      "zh": "抛光",
+      "en": "polishing",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 273,
+      "zh": "间隔",
+      "en": "spacing",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 274,
+      "zh": "调试",
+      "en": "tryout",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 275,
+      "zh": "变形",
+      "en": "deformation",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 276,
+      "zh": "预验收",
+      "en": "prebuyoff",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 277,
+      "zh": "验收",
+      "en": "buyoff",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 278,
+      "zh": "检具",
+      "en": "checking fixture",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 279,
+      "zh": "防反",
+      "en": "fool/error proof/ poka yoke",
+      "category": "安全件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 280,
+      "zh": "六角扳手",
+      "en": "Allen key",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 281,
+      "zh": "装配面",
+      "en": "mating surface",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 282,
+      "zh": "扳手",
+      "en": "spanner",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 283,
+      "zh": "安装",
+      "en": "fix/mount",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 284,
+      "zh": "卷料",
+      "en": "coil",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 285,
+      "zh": "固定",
+      "en": "fasten",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 286,
+      "zh": "拆卸",
+      "en": "dismounting",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 287,
+      "zh": "拼接线",
+      "en": "Joint line",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 288,
+      "zh": "下模浮料板",
+      "en": "floating pad",
+      "category": "板件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 289,
+      "zh": "镜像的",
+      "en": "mirrored",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 290,
+      "zh": "对称的",
+      "en": "symmetrical",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 291,
+      "zh": "毛刺",
+      "en": "burr",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 293,
+      "zh": "上模本体",
+      "en": "Upper shoe",
+      "category": "模座",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 294,
+      "zh": "螺栓",
+      "en": "Screw bolt",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 295,
+      "zh": "导板",
+      "en": "Wear plate",
+      "category": "导向件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 296,
+      "zh": "墩死（打死）块",
+      "en": "Bottom block",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 297,
+      "zh": "铸入式螺孔套",
+      "en": "Eye bolt insert",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 298,
+      "zh": "压板槽（码模槽）",
+      "en": "Clamp slot",
+      "category": "板件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 299,
+      "zh": "运输连接板",
+      "en": "Transport plate",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 300,
+      "zh": "机构驱动器",
+      "en": "CAM driver",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 301,
+      "zh": "机构",
+      "en": "CAM unit",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 302,
+      "zh": "修边&冲孔",
+      "en": "Trim&Pierce",
+      "category": "工艺",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 303,
+      "zh": "机构滑块",
+      "en": "CAM Slider",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 304,
+      "zh": "翻边镶块",
+      "en": "Flange steel",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 305,
+      "zh": "支撑",
+      "en": "Suport",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 306,
+      "zh": "凹坑",
+      "en": "Hollow/Dent",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 307,
+      "zh": "加工",
+      "en": "Machine",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 308,
+      "zh": "铸造孔",
+      "en": "Casting hole/core",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 309,
+      "zh": "铸造镶块",
+      "en": "Casting steel insert",
+      "category": "镶件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 310,
+      "zh": "机床",
+      "en": "Press",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 311,
+      "zh": "机床工作台",
+      "en": "Press bolster",
+      "category": "设备",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 312,
+      "zh": "机床滑块",
+      "en": "Press slide/Ram",
+      "category": "驱动件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 313,
+      "zh": "机床定位",
+      "en": "Press locator",
+      "category": "定位件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 314,
+      "zh": "气顶杆",
+      "en": "Cushion pin",
+      "category": "弹性件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 315,
+      "zh": "成型",
+      "en": "Form",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 316,
+      "zh": "标记",
+      "en": "Stamping mark",
+      "category": "标准件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 317,
+      "zh": "行程",
+      "en": "Stroke/Travel",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 318,
+      "zh": "塑料",
+      "en": "Plastic",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 319,
+      "zh": "六角棍",
+      "en": "Allen key",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 320,
+      "zh": "凸台",
+      "en": "Boss",
+      "category": "通用",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 321,
+      "zh": "气垫",
+      "en": "Cushion",
+      "category": "弹性件",
+      "source": "PPT培训资料"
+    },
+    {
+      "id": 322,
+      "zh": "模仁",
+      "en": "core insert",
+      "category": "镶件",
+      "source": "文件导入"
+    },
+    {
+      "id": 323,
+      "zh": "型腔",
+      "en": "cavity",
+      "category": "成型件",
+      "source": "文件导入"
+    },
+    {
+      "id": 324,
+      "zh": "流道",
+      "en": "runner",
+      "category": "成型件",
+      "source": "文件导入"
+    },
+    {
+      "id": 325,
+      "zh": "分型面",
+      "en": "parting surface",
+      "category": "导入",
+      "source": "文件导入"
+    },
+    {
+      "id": 424,
+      "zh": "选项",
+      "en": "翻译",
+      "category": "导入",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 425,
+      "zh": "落料站",
+      "en": "BLANK DIE",
+      "category": "模座分类",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 426,
+      "zh": "修边站",
+      "en": "TRIM DIE",
+      "category": "导入",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 427,
+      "zh": "成型站",
+      "en": "FORM DIE",
+      "category": "导入",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 428,
+      "zh": "下模刀块",
+      "en": "Matrix/lower trim steel",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 429,
+      "zh": "切离冲头",
+      "en": "cut-off punch",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 430,
+      "zh": "L型压块/耐磨板",
+      "en": "L shape wear plate",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 431,
+      "zh": "修边冲头",
+      "en": "trimming punch",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 432,
+      "zh": "冲头夹板",
+      "en": "punch holder",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 433,
+      "zh": "定位",
+      "en": "gauge/locator",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 434,
+      "zh": "氮气压力表",
+      "en": "panel/control panel",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 435,
+      "zh": "工作/安全压板（挂钩）",
+      "en": "working/safety keeper",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 436,
+      "zh": "导腿",
+      "en": "guide heel/box",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 437,
+      "zh": "单动拉延",
+      "en": "Single action draw",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 438,
+      "zh": "双动拉延",
+      "en": "Double action draw",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 439,
+      "zh": "反向拉延",
+      "en": "Inverted draw",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 440,
+      "zh": "圆孔",
+      "en": "Round hole",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 441,
+      "zh": "方孔",
+      "en": "Square hole",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 442,
+      "zh": "长圆孔/腰形孔",
+      "en": "Slot hole",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 443,
+      "zh": "异形孔",
+      "en": "Shape hole",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 444,
+      "zh": "侧修边",
+      "en": "CAM Trim",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 445,
+      "zh": "侧冲孔",
+      "en": "CAM Pierce",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 446,
+      "zh": "切开",
+      "en": "Separate",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 447,
+      "zh": "废料孔",
+      "en": "scrap opening",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 448,
+      "zh": "机械手模",
+      "en": "transfer dies",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 449,
+      "zh": "侧向力",
+      "en": "thrust force",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 450,
+      "zh": "滤油网板",
+      "en": "emboss sheet",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 451,
+      "zh": "送料高度",
+      "en": "feed height",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 452,
+      "zh": "翻边冲孔",
+      "en": "flange & pierce",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 453,
+      "zh": "翻边折弯",
+      "en": "flange/bending",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 454,
+      "zh": "上翻定位",
+      "en": "flange-up locator",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 455,
+      "zh": "吊冲",
+      "en": "flying cam trim",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 456,
+      "zh": "减薄",
+      "en": "thinning",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 457,
+      "zh": "成型性",
+      "en": "formability",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 458,
+      "zh": "标准",
+      "en": "standard",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 459,
+      "zh": "夹子、钳子、手指",
+      "en": "grippers",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 460,
+      "zh": "半月牙",
+      "en": "half moon",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 461,
+      "zh": "半月牙孔定位",
+      "en": "half moon locator",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 462,
+      "zh": "起吊",
+      "en": "Handling",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 463,
+      "zh": "重载球锁",
+      "en": "heavy ball lock",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 464,
+      "zh": "防侧导腿",
+      "en": "Heel Guide",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 465,
+      "zh": "空站",
+      "en": "idle stage",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 466,
+      "zh": "干涉",
+      "en": "interference",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 467,
+      "zh": "顶牙",
+      "en": "jack screw",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 468,
+      "zh": "盖板",
+      "en": "Keeper Blocks",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 469,
+      "zh": "启动",
+      "en": "kick off",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 470,
+      "zh": "放料和取料",
+      "en": "loading and unloading",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 471,
+      "zh": "送、取件高度",
+      "en": "loading/unloading level",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 472,
+      "zh": "下模垫脚",
+      "en": "lower parallels",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 473,
+      "zh": "接刀口",
+      "en": "mismatches",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 474,
+      "zh": "步距",
+      "en": "pitch",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 475,
+      "zh": "防呆",
+      "en": "Pokayoke",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 476,
+      "zh": "掉废料",
+      "en": "scrap shedding",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 477,
+      "zh": "闭合高度",
+      "en": "shut height",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 478,
+      "zh": "打字码",
+      "en": "Stamps",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 479,
+      "zh": "起吊耳",
+      "en": "lifter lugs",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 480,
+      "zh": "起吊孔",
+      "en": "Lifting holes",
+      "category": "导入",
+      "source": "英语单词表-2023-08-22"
+    },
+    {
+      "id": 481,
+      "zh": "考核时间",
+      "en": "考核时间",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 482,
+      "zh": "学习日期",
+      "en": "学习日期",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 601,
+      "zh": "听译模块",
+      "en": "听译模块",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 602,
+      "zh": "中英",
+      "en": "中英",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 603,
+      "zh": "Yes",
+      "en": "Yes",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 604,
+      "zh": "中文",
+      "en": "中文",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 605,
+      "zh": "防护板",
+      "en": "防护板",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 606,
+      "zh": "挂钩/双层挂钩",
+      "en": "挂钩/双层挂钩",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 607,
+      "zh": "修边镶块",
+      "en": "修边镶块",
+      "category": "导入",
+      "source": "英语学习计划+专业术语表"
+    },
+    {
+      "id": 629,
+      "zh": "X方向（氮气弹弓过孔，锣穿）",
+      "en": "X direction (gas spring through hole, routed through)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 630,
+      "zh": "X:-￠0.00（氮气弹弓沉头，正面CNC单+0.00",
+      "en": "锣深0.00.)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 631,
+      "zh": "X:-￠0.00 ( CNC C'BORE TOP SIDE FOR GAS SPRING",
+      "en": "S+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 632,
+      "zh": "X:-￠0.00（合销孔",
+      "en": "铰)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 633,
+      "zh": "(正面沉头￠0.00*0.00深",
+      "en": "内攻M0.00*1.5牙)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 634,
+      "zh": "(￠0.00*0.00 C'BORE DP0.00 TOP SIDE",
+      "en": "TAP M0.00*1.5 THR)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 635,
+      "zh": "X:-￠0.00（一般孔",
+      "en": "钻穿)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 636,
+      "zh": "X:-（漏油槽",
+      "en": "反面CNC单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 637,
+      "zh": "X:-￠0.00 (DR.THRU FOR CLEARANCE HL",
+      "en": "TAP M0.00 THR)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 638,
+      "zh": "X:-M0.00钻穿",
+      "en": "反面攻深0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 639,
+      "zh": "X:-M0.00 DR.THRU",
+      "en": "TAP DP0.00 OPP.SIDE",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 640,
+      "zh": "X:-M0.00 BLIND HL",
+      "en": "TAP DP0.00 OPP. SIDE",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 641,
+      "zh": "X:-M0.00盲孔",
+      "en": "正面攻深0.00，有效牙0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 642,
+      "zh": "X:-M0.00 DR.THRU FOR JACK SCREW",
+      "en": "TAP THRU",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 643,
+      "zh": "X:-￠0.00（弹弓孔",
+      "en": "反面沉深0.00)有效深0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 644,
+      "zh": "X:-￠0.00 (C'BORE FOR SPRING DP.0.00 OPP.SIDE",
+      "en": "USED DP.0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 645,
+      "zh": "X:-￠0.00 (C'BORE FOR SPRING DP.0.00 TOP.SIDE",
+      "en": "WORK DP.0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 646,
+      "zh": "X:-（避空孔",
+      "en": "锣穿)单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 647,
+      "zh": "X:- (POCKET",
+      "en": "CNC MILL S+0.00 DP0.00 TOP SIDE)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 648,
+      "zh": "X:-￠0.00（两用销过孔",
+      "en": "割)单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 649,
+      "zh": "X:-￠0.00 (LIFTER PIN",
+      "en": "W/C S+0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 650,
+      "zh": "X:-（导尺避空",
+      "en": "CNC单+0.00锣穿)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 651,
+      "zh": "X:- (POCKET FOR RAIL",
+      "en": "CNC MILL THRU",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 652,
+      "zh": "X:-（浮块避空",
+      "en": "正面CNC单+0.00，锣深0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 653,
+      "zh": "X:- (POCKET FOR LIFTER",
+      "en": "CNC MILL DP.0.00 TOP SIDE",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 654,
+      "zh": "X:-（浮块孔",
+      "en": "割）单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 655,
+      "zh": "X:-（LIFTER HL",
+      "en": "W/C)S+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 656,
+      "zh": "（",
+      "en": "反面沉头￠0.00*0.00深，内攻M0.00*1.5牙)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 657,
+      "zh": "X:-￠0.00 (EJECT PIN",
+      "en": "DR.THRU.)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 658,
+      "zh": "X:-￠0.00（导柱（导套）孔",
+      "en": "CNC锣)单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 659,
+      "zh": "X:-M0.00*1.5(SET SCREW",
+      "en": "TAP DP0.00 TOP SIDE)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 660,
+      "zh": "X:-（INSERT HL",
+      "en": "CNC MILL THRU S+0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 661,
+      "zh": "(SHADE AREA",
+      "en": "MILL DP0.00 S+0.00 TOP SIDE)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 662,
+      "zh": "(SHADE AREA FOR HEAD POCKET",
+      "en": "MILL DP0.00 TOP SIDE)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 663,
+      "zh": "X:- (INSERT HL",
+      "en": "CNC MILL THRU. S+0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 664,
+      "zh": "X:-￠0.00（插针孔",
+      "en": "铰)单+0.00",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 665,
+      "zh": "X:-（异形冲孔",
+      "en": "直X斜X",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 666,
+      "zh": "X:-（W/C FOR SPECIAL HL",
+      "en": "0.00 LAND 0.00 TAPER",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 667,
+      "zh": "X:-（W/C FOR PIERCE DIE HL",
+      "en": "0.00 LAND 0.00 TAPER S+0.00)",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 674,
+      "zh": "组模自配",
+      "en": "DIE MAKER.FIT塞打过孔",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 677,
+      "zh": "销孔 PIN HOLE 仿形公",
+      "en": "PROFILE PUNCH",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 681,
+      "zh": "内限位是平衡用的，也叫平衡块，叫BALANCE BLOCK",
+      "en": "外限位是STOP BLOCK",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 682,
+      "zh": "来料SUPPLIED",
+      "en": "MATERIALS",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 683,
+      "zh": "厚度暂加工至17.0",
+      "en": "装配给数加工THICKNESS MACHINED TO 17.0 TEMPORARY.ASSEMBLY SUPPLYTHE NUMBER OF PROCESSING",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 684,
+      "zh": "图框在TITLE层，标数，注解务必放在DIM层 PICTURE FRAME IS AT TITLE FLOOR",
+      "en": "MARKING FIGURE",
+      "category": "导入",
+      "source": "整理图档英文翻译-标准版"
+    },
+    {
+      "id": 685,
+      "zh": "客户",
+      "en": "STD_SPEC",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 686,
+      "zh": "模号",
+      "en": "UM_PROJECT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 687,
+      "zh": "模具类型",
+      "en": "DIE_TYPE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 688,
+      "zh": "产品编号",
+      "en": "PART_NUMBER",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 689,
+      "zh": "产品名称",
+      "en": "PART_NAME",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 690,
+      "zh": "客户编号",
+      "en": "CUSTOMER_SUPPLIER_CODE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 691,
+      "zh": "材质",
+      "en": "MATERIAL_VT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 692,
+      "zh": "料宽",
+      "en": "STOCK_WIDTH",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 693,
+      "zh": "料长",
+      "en": "STOCK_LENGTH",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 694,
+      "zh": "料厚",
+      "en": "SHEET_THINCKNESS",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 695,
+      "zh": "送料方向",
+      "en": "FEED_DIR",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 696,
+      "zh": "料带基准",
+      "en": "DIE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 697,
+      "zh": "工站号",
+      "en": "PROCESS",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 698,
+      "zh": "上模重量",
+      "en": "UPPER_DIE_WEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 699,
+      "zh": "下模重量",
+      "en": "LOWER_DIE_WEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 700,
+      "zh": "模具总重",
+      "en": "TOTAL_DIE_WEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 701,
+      "zh": "夹持行程",
+      "en": "TRANSFER_CLAMP",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 702,
+      "zh": "抬起行程",
+      "en": "TRANSFER_LIFTER",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 703,
+      "zh": "送料步距",
+      "en": "TRANSFER_PITCH",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 704,
+      "zh": "主臂高度距离",
+      "en": "DISTANCE_BETWEEN_MAIN_TRANSFER_RAIL_AND_BOLSTER",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 705,
+      "zh": "主臂之间距离最小值",
+      "en": "MIN_DISTANCE_BETWEEN_MAIN_TRANSFER_RAILS",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 706,
+      "zh": "主臂之间距离最大值",
+      "en": "MAX_DISTANCE_BETWEEN_MAIN_TRANSFER_RAILS",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 707,
+      "zh": "机械手避让尺寸最小要求（加工面）",
+      "en": "BETWEEN_MACHINED_SURFACE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 708,
+      "zh": "机械手避让尺寸最小要求（非加工面）",
+      "en": "BETWEEN_ANY_DIE_ELEMENT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 709,
+      "zh": "冲床吨位",
+      "en": "PRESS_TONNAGE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 710,
+      "zh": "冲床行程",
+      "en": "STROKE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 711,
+      "zh": "送料高度",
+      "en": "FEEDING_HEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 712,
+      "zh": "闭合高度",
+      "en": "SHUT_HEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 713,
+      "zh": "最大装模高度（储运高度）",
+      "en": "MAX_INSTALLATION_HEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 714,
+      "zh": "冲床上台面限重",
+      "en": "MAX_TOTAL_UPPER_TOOLING_WEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 715,
+      "zh": "冲床模具总重限重",
+      "en": "MAX_TOTAL_TOOLING_WEIGHT",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 716,
+      "zh": "冲床对模具大小要求最小值",
+      "en": "MIN_DIE_SIZE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 717,
+      "zh": "冲床对模具大小要求最大值",
+      "en": "MAX_DIE_SIZE",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 718,
+      "zh": "出料传送带伸入距离",
+      "en": "CONVEYOR",
+      "category": "通用",
+      "source": "模具风格-中英文对照表"
+    },
+    {
+      "id": 719,
+      "zh": "塞打",
+      "en": "bolt/spool/retainer bolt",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 720,
+      "zh": "限位块",
+      "en": "distance blocks/stop block",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 721,
+      "zh": "误检支架",
+      "en": "sensor bracket",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 722,
+      "zh": "平衡块",
+      "en": "balance block",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 723,
+      "zh": "浮料杆",
+      "en": "lifter rail/bar",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 724,
+      "zh": "基准孔",
+      "en": "datum hole/RPS holes",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 725,
+      "zh": "固定导尺",
+      "en": "solid stock guide",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 726,
+      "zh": "固定导尺",
+      "en": "solid guide rail",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 727,
+      "zh": "固定导尺",
+      "en": "fitted guide rail",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 728,
+      "zh": "钢链",
+      "en": "steel chain",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 729,
+      "zh": "靠键",
+      "en": "back-up key/key",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 730,
+      "zh": "V型驱动块",
+      "en": "V Driver CAM",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 731,
+      "zh": "滑块驱动座子",
+      "en": "CAM driver retainer",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 732,
+      "zh": "码模槽",
+      "en": "clamping slot",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 733,
+      "zh": "挂钩/双层挂钩",
+      "en": "keeper",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 734,
+      "zh": "导柱",
+      "en": "guide post",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 735,
+      "zh": "脱料板",
+      "en": "stripper",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 736,
+      "zh": "限位块",
+      "en": "distance blocks",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 737,
+      "zh": "脱料板镶件",
+      "en": "stripper insert",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 738,
+      "zh": "漏水孔",
+      "en": "drainage hole",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 739,
+      "zh": "码模槽",
+      "en": "U slot",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 740,
+      "zh": "安全挡板",
+      "en": "safety plate",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 741,
+      "zh": "上托板",
+      "en": "upper adapter",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 742,
+      "zh": "上模座",
+      "en": "upper die shoe",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 743,
+      "zh": "下模座",
+      "en": "lower die shoe/ lower die set",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 744,
+      "zh": "垫板",
+      "en": "adapter",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 745,
+      "zh": "客户铭牌",
+      "en": "customer nameplate",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 746,
+      "zh": "插针",
+      "en": "pilot",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 747,
+      "zh": "凸模",
+      "en": "stamp",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 748,
+      "zh": "压边圈",
+      "en": "binder",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 749,
+      "zh": "震动漏斗",
+      "en": "shaker/vibrator",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 750,
+      "zh": "快速对模孔",
+      "en": "QDC hole",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 751,
+      "zh": "平衡块",
+      "en": "kiss pads",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 752,
+      "zh": "V型导向块",
+      "en": "V-shape heel block",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 753,
+      "zh": "导柱",
+      "en": "guide pin/post",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 754,
+      "zh": "导板",
+      "en": "guide plate",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 755,
+      "zh": "压料板",
+      "en": "pad",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 756,
+      "zh": "脱料板",
+      "en": "upper pad",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 757,
+      "zh": "抬料板",
+      "en": "lower pad",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 758,
+      "zh": "滑块座子",
+      "en": "CAM retainer",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 759,
+      "zh": "柱塞",
+      "en": "pressure pin",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 760,
+      "zh": "导柱",
+      "en": "guide pin",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 761,
+      "zh": "分模线",
+      "en": "profile line",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 762,
+      "zh": "分模线",
+      "en": "Punch outline",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 763,
+      "zh": "减重孔",
+      "en": "core",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 764,
+      "zh": "吊耳",
+      "en": "Lifting hook",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 765,
+      "zh": "对顶块",
+      "en": "Striker plate",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 766,
+      "zh": "拉延凸模",
+      "en": "Draw punch",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 767,
+      "zh": "塞打",
+      "en": "Retainer bolt",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 768,
+      "zh": "滤油网板",
+      "en": "tear drop",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 769,
+      "zh": "翻边",
+      "en": "flange",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 770,
+      "zh": "防反",
+      "en": "foolproof",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 771,
+      "zh": "导套座子",
+      "en": "guide bushing riser",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 772,
+      "zh": "导腿",
+      "en": "guide heel",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 773,
+      "zh": "导向块",
+      "en": "heel block",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 774,
+      "zh": "导腿",
+      "en": "heel posts",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 775,
+      "zh": "侧销",
+      "en": "keeper pins",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 776,
+      "zh": "盖板",
+      "en": "keeper plates",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 777,
+      "zh": "直身",
+      "en": "land",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 778,
+      "zh": "减重孔",
+      "en": "lighting hole",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 779,
+      "zh": "下模镶块",
+      "en": "lower die steels",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 780,
+      "zh": "下模镶块",
+      "en": "lower insert",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 781,
+      "zh": "下模座",
+      "en": "lower shoe",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 782,
+      "zh": "接刀口",
+      "en": "cookie bite",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 783,
+      "zh": "接刀口",
+      "en": "notch",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 784,
+      "zh": "顶针",
+      "en": "oil breakers",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 785,
+      "zh": "回位钩",
+      "en": "Positive return",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 786,
+      "zh": "修边",
+      "en": "trim/trimming",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 787,
+      "zh": "传感器",
+      "en": "sensor",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 788,
+      "zh": "垫片",
+      "en": "shim / spacer",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 789,
+      "zh": "传送模",
+      "en": "transfer die",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 790,
+      "zh": "吊钩",
+      "en": "lifting flange",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 791,
+      "zh": "吊钩",
+      "en": "hoisting hook",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 792,
+      "zh": "吊钩",
+      "en": "lifter lug",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 793,
+      "zh": "吊棒",
+      "en": "lift pins",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 794,
+      "zh": "吊耳",
+      "en": "lifting lug",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 795,
+      "zh": "起吊牙",
+      "en": "transport threads",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 796,
+      "zh": "起吊牙",
+      "en": "lifting thread hole",
+      "category": "通用",
+      "source": "英语单词表"
+    },
+    {
+      "id": 797,
+      "zh": "导套座子",
+      "en": "guide bush holder",
+      "category": "通用",
+      "source": "英语学习计划"
+    },
+    {
+      "id": 798,
+      "zh": "平衡块",
+      "en": "kiss pad",
+      "category": "通用",
+      "source": "英语学习计划"
+    },
+    {
+      "id": 799,
+      "zh": "塌陷",
+      "en": "Collapse",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 800,
+      "zh": "补偿",
+      "en": "Offset",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 801,
+      "zh": "拉延筋",
+      "en": "Draw bead",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 802,
+      "zh": "钻",
+      "en": "drill",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 803,
+      "zh": "磨",
+      "en": "grind",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 804,
+      "zh": "焊在一起",
+      "en": "weld together",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 805,
+      "zh": "铰",
+      "en": "ream",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 806,
+      "zh": "软",
+      "en": "soft",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 807,
+      "zh": "硬",
+      "en": "hard",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 808,
+      "zh": "钢",
+      "en": "steel",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 809,
+      "zh": "铁",
+      "en": "iron",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 810,
+      "zh": "球铁",
+      "en": "ductile cast iron（常用）",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 811,
+      "zh": "铝",
+      "en": "aluminum",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 812,
+      "zh": "金",
+      "en": "gold",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 813,
+      "zh": "银",
+      "en": "silver",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 814,
+      "zh": "铜",
+      "en": "bronze/copper",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 815,
+      "zh": "替换冲床",
+      "en": "reserve press",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 816,
+      "zh": "网板",
+      "en": "emboss chute",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 817,
+      "zh": "更新",
+      "en": "update",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 818,
+      "zh": "开裂",
+      "en": "crack/split",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 819,
+      "zh": "回弹",
+      "en": "spring-back",
+      "category": "通用",
+      "source": "图片导入"
+    },
+    {
+      "id": 820,
+      "zh": "网板",
+      "en": "emboss sheet",
+      "category": "通用",
+      "source": "模具术语库Excel"
+    }
+  ]
+}

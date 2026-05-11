@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>模具行业专属翻译系统</title>
+  <script>
+    // 拦截 file:// 协议访问，自动跳转到正确地址
+    if (window.location.protocol === 'file:') {
+      window.location.href = 'http://localhost:5600';
+    }
+  </script>
+  <style>
+    :root {
+      --primary: #1a56db;
+      --primary-dark: #1245b8;
+      --accent: #f59e0b;
+      --success: #10b981;
+      --danger: #ef4444;
+      --bg: #f0f4f8;
+      --card: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --sidebar-w: 220px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); display: flex; height: 100vh; overflow: hidden; }
+
+    /* ─── Sidebar ─── */
+    .sidebar {
+      width: var(--sidebar-w);
+      background: linear-gradient(180deg, #0f2157 0%, #1a3a7a 100%);
+      display: flex; flex-direction: column;
+      padding: 0; flex-shrink: 0;
+    }
+    .sidebar-logo {
+      padding: 22px 20px 18px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .sidebar-logo h1 {
+      font-size: 15px; font-weight: 700; color: #fff;
+      line-height: 1.4;
+    }
+    .sidebar-logo p { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 3px; }
+    .sidebar-logo .badge {
+      display: inline-block; background: var(--accent); color: #fff;
+      font-size: 10px; padding: 1px 6px; border-radius: 8px; margin-top: 6px;
+    }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 12px 20px; cursor: pointer; color: rgba(255,255,255,0.7);
+      font-size: 14px; transition: all 0.2s; border-left: 3px solid transparent;
+    }
+    .nav-item:hover { background: rgba(255,255,255,0.08); color: #fff; }
+    .nav-item.active { background: rgba(255,255,255,0.12); color: #fff; border-left-color: var(--accent); }
+    .nav-item .icon { font-size: 18px; width: 22px; text-align: center; }
+    .nav-sep { height: 1px; background: rgba(255,255,255,0.08); margin: 8px 0; }
+
+    .sidebar-stats {
+      margin-top: auto; padding: 16px 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .sidebar-stats .stat-label { font-size: 11px; color: rgba(255,255,255,0.4); }
+    .sidebar-stats .stat-val { font-size: 22px; font-weight: 700; color: var(--accent); }
+    .sidebar-stats .stat-desc { font-size: 11px; color: rgba(255,255,255,0.5); }
+
+    /* ─── Main Content ─── */
+    .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .topbar {
+      background: #fff; border-bottom: 1px solid var(--border);
+      padding: 14px 28px; display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .topbar h2 { font-size: 17px; font-weight: 600; color: var(--text); }
+    .topbar .status-dot { width: 8px; height: 8px; background: var(--success); border-radius: 50%; display: inline-block; margin-right: 6px; }
+    .topbar .status-text { font-size: 13px; color: var(--text-muted); }
+
+    .content { flex: 1; overflow-y: auto; padding: 24px 28px; }
+
+    /* ─── Cards ─── */
+    .card {
+      background: var(--card); border-radius: 12px;
+      border: 1px solid var(--border); padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    .card-title { font-size: 15px; font-weight: 600; margin-bottom: 16px; color: var(--text); display: flex; align-items: center; gap: 8px; }
+
+    /* ─── Tabs ─── */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* ─── Translate Page ─── */
+    .lang-toggle {
+      display: flex; gap: 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+      margin-bottom: 16px; width: fit-content;
+    }
+    .lang-btn {
+      padding: 8px 22px; cursor: pointer; font-size: 14px; background: #fff; color: var(--text-muted);
+      border: none; transition: all 0.2s;
+    }
+    .lang-btn.active { background: var(--primary); color: #fff; }
+
+    .translate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .translate-panel { position: relative; }
+    .translate-panel label { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; display: block; }
+    .translate-panel textarea {
+      width: 100%; height: 200px; padding: 14px; border: 1px solid var(--border);
+      border-radius: 8px; font-size: 14px; font-family: inherit;
+      resize: vertical; outline: none; transition: border-color 0.2s;
+      line-height: 1.6;
+    }
+    .translate-panel textarea:focus { border-color: var(--primary); }
+    .translate-panel textarea[readonly] { background: #f8fafc; color: var(--text); }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 20px; border-radius: 8px; border: none;
+      font-size: 14px; font-weight: 500; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-success:hover { background: #059669; }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-danger:hover { background: #dc2626; }
+    .btn-outline { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
+    .btn-outline:hover { background: #eff6ff; }
+    .btn-sm { padding: 5px 12px; font-size: 12px; }
+    .btn-xs { padding: 3px 8px; font-size: 11px; }
+
+    .term-chips {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px;
+    }
+    .chip {
+      background: #eff6ff; color: var(--primary); border: 1px solid #bfdbfe;
+      border-radius: 20px; padding: 3px 10px; font-size: 12px;
+    }
+
+    /* ─── File Upload ─── */
+    .upload-zone {
+      border: 2px dashed var(--border); border-radius: 10px;
+      padding: 40px 20px; text-align: center; cursor: pointer;
+      transition: all 0.2s; background: #fafbfc;
+    }
+    .upload-zone:hover, .upload-zone.drag-over { border-color: var(--primary); background: #eff6ff; }
+    .upload-zone .upload-icon { font-size: 40px; margin-bottom: 10px; }
+    .upload-zone p { font-size: 14px; color: var(--text-muted); }
+    .upload-zone p strong { color: var(--primary); }
+    .upload-zone input { display: none; }
+    .file-list { margin-top: 14px; }
+    .file-item {
+      display: flex; align-items: center; gap: 12px;
+      padding: 10px 14px; background: #f8fafc; border-radius: 8px;
+      border: 1px solid var(--border); margin-bottom: 8px;
+    }
+    .file-item .file-icon { font-size: 20px; }
+    .file-item .file-info { flex: 1; }
+    .file-item .file-name { font-size: 13px; font-weight: 500; }
+    .file-item .file-size { font-size: 11px; color: var(--text-muted); }
+    .progress-bar { height: 4px; background: #e2e8f0; border-radius: 2px; margin-top: 6px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--primary); border-radius: 2px; transition: width 0.3s; }
+
+    /* ─── Terminology Table ─── */
+    .toolbar {
+      display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .search-box {
+      flex: 1; min-width: 200px; padding: 8px 14px;
+      border: 1px solid var(--border); border-radius: 8px; font-size: 14px;
+      outline: none; font-family: inherit;
+    }
+    .search-box:focus { border-color: var(--primary); }
+    select.filter-select {
+      padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px;
+      font-size: 14px; background: #fff; cursor: pointer;
+      outline: none; font-family: inherit;
+    }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      background: #f8fafc; padding: 10px 14px; text-align: left;
+      font-weight: 600; color: var(--text-muted); border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px 14px; border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    tr:hover td { background: #fafbff; }
+    .category-tag {
+      display: inline-block; padding: 2px 8px; border-radius: 10px;
+      font-size: 11px; font-weight: 500;
+      background: #e0f2fe; color: #0369a1;
+    }
+    .category-tag.cat-成型件 { background: #dcfce7; color: #166534; }
+    .category-tag.cat-驱动件 { background: #fef3c7; color: #92400e; }
+    .category-tag.cat-弹性件 { background: #fce7f3; color: #9d174d; }
+    .category-tag.cat-气动件 { background: #ede9fe; color: #5b21b6; }
+    .category-tag.cat-板件 { background: #ffedd5; color: #9a3412; }
+
+    .empty-state {
+      text-align: center; padding: 50px 20px; color: var(--text-muted);
+    }
+    .empty-state .empty-icon { font-size: 48px; margin-bottom: 12px; }
+
+    /* ─── Modal ─── */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.4);
+      display: flex; align-items: center; justify-content: center; z-index: 1000;
+      display: none;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: #fff; border-radius: 14px; padding: 28px;
+      width: 440px; max-width: 95vw; box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    }
+    .modal h3 { font-size: 17px; font-weight: 600; margin-bottom: 20px; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; color: var(--text-muted); margin-bottom: 5px; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 9px 12px; border: 1px solid var(--border);
+      border-radius: 7px; font-size: 14px; outline: none; font-family: inherit;
+    }
+    .form-group input:focus, .form-group select:focus { border-color: var(--primary); }
+    .modal-footer { display: flex; gap: 10px; justify-content: flex-end; margin-top: 22px; }
+
+    /* ─── Toast ─── */
+    .toast-container {
+      position: fixed; top: 20px; right: 20px; z-index: 2000; display: flex; flex-direction: column; gap: 8px;
+    }
+    .toast {
+      padding: 12px 18px; border-radius: 8px; font-size: 13px; font-weight: 500;
+      color: #fff; max-width: 300px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      animation: slideIn 0.3s ease;
+    }
+    .toast.success { background: var(--success); }
+    .toast.error { background: var(--danger); }
+    .toast.info { background: var(--primary); }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
+
+    /* ─── Stats Cards ─── */
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+    .stat-card {
+      background: var(--card); border-radius: 10px; border: 1px solid var(--border);
+      padding: 18px 20px;
+    }
+    .stat-card .s-label { font-size: 12px; color: var(--text-muted); margin-bottom: 6px; }
+    .stat-card .s-val { font-size: 28px; font-weight: 700; color: var(--primary); }
+    .stat-card .s-desc { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    /* loading */
+    .spinner { display: inline-block; width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin 0.7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <h1>🔧 模具翻译<br>专属系统</h1>
+    <p>Mold Industry Translator</p>
+    <span class="badge">v3.0</span>
+  </div>
+  <div class="nav-item active" onclick="showPage('translate')">
+    <span class="icon">🌐</span> 文本翻译
+  </div>
+  <div class="nav-item" onclick="showPage('file')">
+    <span class="icon">📁</span> 文件翻译
+  </div>
+  <div class="nav-sep"></div>
+  <div class="nav-item" onclick="showPage('terms')">
+    <span class="icon">📚</span> 术语库管理
+  </div>
+  <div class="nav-item" onclick="showPage('import')">
+    <span class="icon">⬆️</span> 批量导入术语
+  </div>
+  <div class="sidebar-stats">
+    <div class="stat-label">术语库收录</div>
+    <div class="stat-val" id="sidebar-count">--</div>
+    <div class="stat-desc">条专业术语</div>
+  </div>
+  <div class="nav-sep"></div>
+  <div class="nav-item" onclick="handleLogout()" style="color: rgba(255,255,255,0.5); font-size:13px;">
+    <span class="icon">🚪</span> 退出登录
+  </div>
+</aside>
+
+<!-- Main -->
+<div class="main">
+  <div class="topbar">
+    <h2 id="page-title">文本翻译</h2>
+    <div>
+      <span class="status-dot"></span>
+      <span class="status-text" id="system-status">系统正常运行</span>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ═══ 文本翻译 ═══ -->
+    <div class="page active" id="page-translate">
+      <div class="card">
+        <div class="card-title">🌐 文本翻译（术语库优先）</div>
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="btn-zh2en" onclick="setDirection('zh2en')">中文 → 英文</button>
+          <button class="lang-btn" id="btn-en2zh" onclick="setDirection('en2zh')">英文 → 中文</button>
+        </div>
+        <div class="translate-grid">
+          <div class="translate-panel">
+            <label id="src-label">原文（中文）</label>
+            <textarea id="src-text" placeholder="请输入要翻译的中文文本..."></textarea>
+          </div>
+          <div class="translate-panel">
+            <label id="tgt-label">译文（英文）</label>
+            <textarea id="tgt-text" readonly placeholder="翻译结果将显示在这里..."></textarea>
+          </div>
+        </div>
+        <div style="margin-top:14px; display:flex; gap:10px; align-items:center;">
+          <button class="btn btn-primary" onclick="doTranslateText()" id="trans-btn">
+            🔄 开始翻译
+          </button>
+          <button class="btn btn-outline" onclick="clearText()">清空</button>
+          <button class="btn btn-outline" onclick="copyResult()">📋 复制结果</button>
+        </div>
+        <div id="used-terms-area" style="display:none; margin-top:14px;">
+          <div style="font-size:13px; color:var(--text-muted); margin-bottom:6px;">✅ 本次使用了 <strong id="term-count">0</strong> 条专业术语：</div>
+          <div class="term-chips" id="term-chips"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ 文件翻译 ═══ -->
+    <div class="page" id="page-file">
+      <div class="card">
+        <div class="card-title">📁 文件翻译</div>
+        <div style="margin-bottom:14px; display:flex; gap:10px; align-items:center;">
+          <span style="font-size:13px; color:var(--text-muted);">翻译方向：</span>
+          <div class="lang-toggle">
+            <button class="lang-btn active" id="file-btn-zh2en" onclick="setFileDirection('zh2en')">中文 → 英文</button>
+            <button class="lang-btn" id="file-btn-en2zh" onclick="setFileDirection('en2zh')">英文 → 中文</button>
+          </div>
+        </div>
+          <div class="upload-zone" id="upload-zone" onclick="document.getElementById('file-input').click()"
+             ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event)">
+          <div class="upload-icon">📂</div>
+          <p><strong>点击上传</strong> 或拖拽文件到此处</p>
+          <p style="margin-top:6px;">支持格式：.docx &nbsp;|&nbsp; .doc &nbsp;|&nbsp; .xlsx &nbsp;|&nbsp; .xls &nbsp;|&nbsp; .pptx &nbsp;|&nbsp; .ppt &nbsp;|&nbsp; .pdf &nbsp;|&nbsp; .rtf</p>
+          <input type="file" id="file-input" accept=".docx,.doc,.xlsx,.xls,.pptx,.ppt,.pdf,.rtf" onchange="handleFileSelect(event)" />
+        </div>
+        <div class="file-list" id="file-list"></div>
+        <div id="file-action" style="display:none; margin-top:14px;">
+          <button class="btn btn-primary" onclick="doTranslateFile()" id="file-trans-btn">
+            🔄 开始翻译文件
+          </button>
+        </div>
+        <div id="download-area" style="display:none; margin-top:16px;">
+          <div style="padding:14px; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:8px; display:flex; align-items:center; gap:12px;">
+            <span style="font-size:24px;">✅</span>
+            <div style="flex:1;">
+              <div style="font-size:14px; font-weight:600; color:#166534;">翻译完成！</div>
+              <div style="font-size:12px; color:#166534; margin-top:2px;" id="download-name"></div>
+            </div>
+            <a id="download-link" class="btn btn-success" href="#" download>⬇️ 下载译文</a>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div class="card-title" style="font-size:13px; color:var(--text-muted);">💡 使用说明</div>
+        <ul style="font-size:13px; color:var(--text-muted); line-height:2; padding-left:20px;">
+          <li>上传文件后，系统将优先使用模具术语库进行翻译</li>
+          <li>原文件格式、排版、图片保持完全不变，仅替换文字内容</li>
+          <li>PDF格式：仅支持可编辑文字型PDF；扫描版/图片型PDF需联系管理员处理</li>
+          <li>翻译完成后点击下载按钮获取译文文件</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ═══ 术语库管理 ═══ -->
+    <div class="page" id="page-terms">
+      <div class="stats-grid" id="category-stats"></div>
+      <div class="card">
+        <div class="card-title">📚 术语库管理</div>
+        <div class="toolbar">
+          <input class="search-box" id="term-search" placeholder="🔍 搜索术语（中文或英文）..." oninput="searchTerms()" />
+          <select class="filter-select" id="cat-filter" onchange="filterTerms()">
+            <option value="">全部分类</option>
+          </select>
+          <button class="btn btn-primary btn-sm" onclick="openAddModal()">+ 新增术语</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>中文</th>
+                <th>英文</th>
+                <th>分类</th>
+                <th>来源</th>
+                <th style="width:100px;">操作</th>
+              </tr>
+            </thead>
+            <tbody id="terms-tbody"></tbody>
+          </table>
+          <div class="empty-state" id="terms-empty" style="display:none;">
+            <div class="empty-icon">📭</div>
+            <div>暂无匹配术语</div>
+          </div>
+        </div>
+        <div style="margin-top:12px; font-size:13px; color:var(--text-muted);" id="terms-count-label"></div>
+      </div>
+    </div>
+
+    <!-- ═══ 批量导入 ═══ -->
+    <div class="page" id="page-import">
+      <!-- 导入方式切换 -->
+      <div class="card" style="padding:18px 24px;">
+        <div class="card-title" style="margin-bottom:14px;">⬆️ 批量导入术语</div>
+        <div class="lang-toggle" style="margin-bottom:18px;">
+          <button class="lang-btn active" id="tab-json" onclick="switchImportTab('json')">📋 粘贴 JSON</button>
+          <button class="lang-btn" id="tab-file" onclick="switchImportTab('file')">📂 上传文件</button>
+        </div>
+
+        <!-- 方式一：粘贴 JSON -->
+        <div id="panel-json">
+          <p style="font-size:13px; color:var(--text-muted); margin-bottom:12px;">
+            粘贴 JSON 格式的术语数组，每条记录包含 <code>zh</code>（中文）和 <code>en</code>（英文）字段，<code>category</code> 可选。
+          </p>
+          <textarea id="import-json" style="width:100%; height:240px; font-family:monospace; font-size:13px; padding:14px; border:1px solid var(--border); border-radius:8px; outline:none; resize:vertical;"
+            placeholder='[
+  {"zh": "模仁", "en": "core insert", "category": "镶件"},
+  {"zh": "型腔", "en": "cavity", "category": "成型件"},
+  {"zh": "分型面", "en": "parting surface", "category": "结构件"}
+]'></textarea>
+          <div style="margin-top:12px; display:flex; gap:10px;">
+            <button class="btn btn-primary" onclick="doJsonImport()">⬆️ 导入</button>
+            <button class="btn btn-outline" onclick="loadImportTemplate()">📋 加载示例</button>
+          </div>
+        </div>
+
+        <!-- 方式二：上传文件 -->
+        <div id="panel-file" style="display:none;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;">
+            <!-- 上传区域 -->
+            <div>
+              <p style="font-size:13px; color:var(--text-muted); margin-bottom:10px;">
+                支持 <strong>.xlsx</strong> 和 <strong>.csv</strong> 文件，系统将自动识别列名：
+              </p>
+              <div class="upload-zone" id="import-upload-zone"
+                   style="padding:28px 16px; position:relative;"
+                   ondragover="handleImportDragOver(event)" ondragleave="handleImportDragLeave(event)" ondrop="handleImportDrop(event)">
+                <div class="upload-icon">📂</div>
+                <p style="font-size:13px;"><strong>点击上传</strong> 或拖拽文件到此</p>
+                <p style="font-size:11px; margin-top:4px;">.xlsx 格式（Excel）&nbsp;·&nbsp;.csv 格式</p>
+                <input type="file" id="import-file-input" accept=".xlsx,.csv"
+                       style="display:none;"
+                       onchange="handleImportFileSelect(event)" />
+              </div>
+              <div id="import-file-info" style="display:none; margin-top:10px;"></div>
+              <div style="margin-top:12px;">
+                <button class="btn btn-primary" onclick="document.getElementById('import-file-input').click()" id="select-file-btn" style="width:100%;">
+                  📂 选择文件
+                </button>
+              </div>
+            </div>
+
+            <!-- 列名说明 -->
+            <div style="background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:16px;">
+              <div style="font-size:13px; font-weight:600; color:var(--text); margin-bottom:10px;">📌 列名识别规则</div>
+              <div style="font-size:12px; color:var(--text-muted); line-height:2;">
+                <div style="margin-bottom:6px;"><strong style="color:var(--primary);">中文列：</strong>zh / 中文 / 术语（中文）</div>
+                <div style="margin-bottom:6px;"><strong style="color:var(--primary);">英文列：</strong>en / 英文 / 术语（英文）</div>
+                <div><strong style="color:var(--text-muted);">分类列：</strong>category / 分类 / 类别（可选）</div>
+              </div>
+              <div style="margin-top:12px; font-size:11px; color:var(--text-muted); background:#fff3cd; border:1px solid #ffe69c; border-radius:6px; padding:8px;">
+                💡 系统会<strong>自动跳过空行</strong>，并<strong>去除前后空格</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 解析预览区（上传后显示） -->
+          <div id="import-preview-area" style="display:none;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+              <div style="font-size:14px; font-weight:600;">
+                📋 解析预览（共 <span id="preview-count" style="color:var(--primary);">0</span> 条）
+              </div>
+              <div style="font-size:12px; color:var(--text-muted);" id="preview-hint"></div>
+            </div>
+            <div class="table-wrap" style="max-height:280px; overflow-y:auto; border:1px solid var(--border); border-radius:8px;">
+              <table style="font-size:12px;">
+                <thead style="position:sticky; top:0; z-index:1;">
+                  <tr>
+                    <th style="width:40px;">#</th>
+                    <th>中文术语</th>
+                    <th>英文术语</th>
+                    <th>分类</th>
+                  </tr>
+                </thead>
+                <tbody id="preview-tbody" style="background:#fff;"></tbody>
+              </table>
+            </div>
+
+            <!-- 错误提示 -->
+            <div id="preview-errors" style="display:none; margin-top:10px;"></div>
+
+            <div style="margin-top:14px; display:flex; gap:10px; align-items:center;">
+              <button class="btn btn-success" onclick="confirmFileImport()" id="confirm-import-btn">
+                ✅ 确认导入
+              </button>
+              <button class="btn btn-outline" onclick="cancelFileImport()">取消</button>
+              <span style="font-size:12px; color:var(--text-muted); margin-left:8px;" id="import-status-msg"></span>
+            </div>
+          </div>
+
+          <div id="import-result" style="margin-top:16px; display:none;"></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /content -->
+</div><!-- /main -->
+
+<!-- ─── Add/Edit Modal ─── -->
+<div class="modal-overlay" id="term-modal">
+  <div class="modal">
+    <h3 id="modal-title">新增术语</h3>
+    <input type="hidden" id="modal-id" />
+    <div class="form-group">
+      <label>中文 *</label>
+      <input type="text" id="modal-zh" placeholder="例：脱料板" />
+    </div>
+    <div class="form-group">
+      <label>英文 *</label>
+      <input type="text" id="modal-en" placeholder="例：stripper plate" />
+    </div>
+    <div class="form-group">
+      <label>分类</label>
+      <select id="modal-category">
+        <option>结构件</option><option>成型件</option><option>驱动件</option>
+        <option>弹性件</option><option>气动件</option><option>导向件</option>
+        <option>板件</option><option>镶件</option><option>顶出件</option>
+        <option>标准件</option><option>冲头</option><option>模座</option>
+        <option>定位件</option><option>耐磨件</option><option>标识件</option>
+        <option>安全件</option><option>液压件</option><option>通用</option>
+        <option>自定义</option>
+      </select>
+    </div>
+    <div class="form-footer" id="modal-footer-msg" style="font-size:12px; color:var(--danger); margin-top:6px; display:none;"></div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" onclick="closeModal()">取消</button>
+      <button class="btn btn-primary" onclick="saveTerm()" id="save-btn">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast container -->
+<div class="toast-container" id="toast-container"></div>
+
+<script>
+const API = '';
+let allTerms = [];
+let fileDirection = 'en'; // target language
+let textDirection = 'zh2en';
+let selectedFile = null;
+
+// ─── Init ──────────────────────────────────────────────────
+window.addEventListener('DOMContentLoaded', async () => {
+  // 无需登录验证，直接加载
+  await loadStatus();
+  await loadTerms();
+});
+
+// ─── Logout（已关闭登录，此函数保留但无实际跳转）────────────
+async function handleLogout() {
+  // 登录功能已关闭，无需退出操作
+}
+
+// ─── 统一 fetch 封装（已移除401跳转）───────────────────────
+async function authFetch(url, options = {}) {
+  const res = await fetch(url, {
+    ...options,
+    credentials: 'include'
+  });
+  return res;
+}
+
+async function loadStatus() {
+  try {
+    const res = await authFetch(`${API}/api/status`);
+    const data = await res.json();
+    document.getElementById('sidebar-count').textContent = data.term_count;
+    document.getElementById('system-status').textContent = `在线 | 术语库 ${data.term_count} 条`;
+  } catch (e) {
+    if (true) {
+      document.getElementById('system-status').textContent = '连接失败';
+    }
+  }
+}
+
+// ─── Navigation ───────────────────────────────────────────
+const pageTitles = {
+  translate: '文本翻译',
+  file: '文件翻译',
+  terms: '术语库管理',
+  import: '批量导入术语'
+};
+
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('page-' + name).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => {
+    if (n.textContent.trim().includes(pageTitles[name])) n.classList.add('active');
+  });
+  document.getElementById('page-title').textContent = pageTitles[name];
+  if (name === 'terms') loadTerms();
+}
+
+// ─── Text Translation ─────────────────────────────────────
+function setDirection(dir) {
+  textDirection = dir;
+  document.getElementById('btn-zh2en').classList.toggle('active', dir === 'zh2en');
+  document.getElementById('btn-en2zh').classList.toggle('active', dir === 'en2zh');
+  document.getElementById('src-label').textContent = dir === 'zh2en' ? '原文（中文）' : '原文（英文）';
+  document.getElementById('tgt-label').textContent = dir === 'zh2en' ? '译文（英文）' : '译文（中文）';
+  document.getElementById('src-text').placeholder = dir === 'zh2en' ? '请输入要翻译的中文文本...' : 'Enter English text to translate...';
+  document.getElementById('tgt-text').placeholder = dir === 'zh2en' ? '翻译结果将显示在这里...' : '翻译结果将显示在这里...';
+  clearText();
+}
+
+async function doTranslateText() {
+  const text = document.getElementById('src-text').value.trim();
+  if (!text) { toast('请输入要翻译的文本', 'error'); return; }
+
+  const btn = document.getElementById('trans-btn');
+  btn.innerHTML = '<span class="spinner"></span> 翻译中...';
+  btn.disabled = true;
+
+  try {
+    const target = textDirection === 'zh2en' ? 'en' : 'zh';
+    const res = await authFetch(`${API}/api/translate/text`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text, target })
+    });
+    const data = await res.json();
+    if (data.success) {
+      document.getElementById('tgt-text').value = data.translated;
+      if (data.used_count > 0) {
+        document.getElementById('used-terms-area').style.display = 'block';
+        document.getElementById('term-count').textContent = data.used_count;
+        const chips = document.getElementById('term-chips');
+        chips.innerHTML = data.used_terms.map(t =>
+          `<span class="chip">📌 ${t.original} → ${t.translated}</span>`
+        ).join('');
+      } else {
+        document.getElementById('used-terms-area').style.display = 'none';
+      }
+    } else {
+      toast(data.message || '翻译失败', 'error');
+    }
+  } catch (e) {
+    toast('网络错误，请检查服务是否运行', 'error');
+  }
+
+  btn.innerHTML = '🔄 开始翻译';
+  btn.disabled = false;
+}
+
+function clearText() {
+  document.getElementById('src-text').value = '';
+  document.getElementById('tgt-text').value = '';
+  document.getElementById('used-terms-area').style.display = 'none';
+}
+
+function copyResult() {
+  const text = document.getElementById('tgt-text').value;
+  if (!text) { toast('暂无翻译结果', 'error'); return; }
+  navigator.clipboard.writeText(text).then(() => toast('已复制到剪贴板', 'success'));
+}
+
+// ─── File Translation ─────────────────────────────────────
+function setFileDirection(dir) {
+  fileDirection = dir === 'zh2en' ? 'en' : 'zh';
+  document.getElementById('file-btn-zh2en').classList.toggle('active', dir === 'zh2en');
+  document.getElementById('file-btn-en2zh').classList.toggle('active', dir === 'en2zh');
+}
+
+function handleDragOver(e) {
+  e.preventDefault();
+  document.getElementById('upload-zone').classList.add('drag-over');
+}
+function handleDragLeave(e) {
+  document.getElementById('upload-zone').classList.remove('drag-over');
+}
+function handleDrop(e) {
+  e.preventDefault();
+  document.getElementById('upload-zone').classList.remove('drag-over');
+  const files = e.dataTransfer.files;
+  if (files.length) processFile(files[0]);
+}
+function handleFileSelect(e) {
+  if (e.target.files.length) processFile(e.target.files[0]);
+}
+
+function processFile(file) {
+  selectedFile = file;
+  const ext = file.name.split('.').pop().toLowerCase();
+  const icons = {
+    docx: '📝', doc: '📝', xlsx: '📊', xls: '📊',
+    pptx: '📊', ppt: '📊', pdf: '📄', rtf: '📄'
+  };
+  const icon = icons[ext] || '📁';
+  const size = (file.size / 1024).toFixed(1) + ' KB';
+
+  document.getElementById('file-list').innerHTML = `
+    <div class="file-item">
+      <span class="file-icon">${icon}</span>
+      <div class="file-info">
+        <div class="file-name">${file.name}</div>
+        <div class="file-size">${size}</div>
+      </div>
+      <button class="btn btn-outline btn-xs" onclick="clearFile()">✕</button>
+    </div>`;
+  document.getElementById('file-action').style.display = 'block';
+  document.getElementById('download-area').style.display = 'none';
+}
+
+function clearFile() {
+  selectedFile = null;
+  document.getElementById('file-list').innerHTML = '';
+  document.getElementById('file-action').style.display = 'none';
+  document.getElementById('download-area').style.display = 'none';
+  document.getElementById('file-input').value = '';
+}
+
+async function doTranslateFile() {
+  if (!selectedFile) { toast('请先选择文件', 'error'); return; }
+
+  const btn = document.getElementById('file-trans-btn');
+  btn.innerHTML = '<span class="spinner"></span> 翻译中，请稍候...';
+  btn.disabled = true;
+
+  // 添加进度条
+  document.getElementById('file-list').querySelector('.file-item').insertAdjacentHTML('beforeend',
+    `<div class="progress-bar" style="position:absolute;bottom:0;left:0;right:0;">
+      <div class="progress-fill" id="prog" style="width:0%"></div>
+    </div>`);
+
+  // 模拟进度
+  let prog = 0;
+  const interval = setInterval(() => {
+    prog = Math.min(prog + 5, 85);
+    const el = document.getElementById('prog');
+    if (el) el.style.width = prog + '%';
+  }, 300);
+
+  try {
+    const formData = new FormData();
+    formData.append('file', selectedFile);
+    formData.append('target', fileDirection);
+
+    const res = await authFetch(`${API}/api/translate/file`, {
+      method: 'POST',
+      body: formData
+    });
+    const data = await res.json();
+
+    clearInterval(interval);
+    const progEl = document.getElementById('prog');
+    if (progEl) progEl.style.width = '100%';
+
+    if (data.success) {
+      document.getElementById('download-area').style.display = 'block';
+      document.getElementById('download-name').textContent = data.download_name;
+      const link = document.getElementById('download-link');
+      link.href = `${API}${data.download_url}`;
+      link.download = data.download_name;
+      toast('文件翻译完成！', 'success');
+    } else {
+      toast(data.message || '翻译失败', 'error');
+    }
+  } catch (e) {
+    clearInterval(interval);
+    toast('翻译失败，请检查服务状态', 'error');
+  }
+
+  btn.innerHTML = '🔄 开始翻译文件';
+  btn.disabled = false;
+}
+
+// ─── Terms Management ─────────────────────────────────────
+async function loadTerms() {
+  try {
+    const res = await authFetch(`${API}/api/terms`);
+    const data = await res.json();
+    allTerms = data.terms || [];
+    document.getElementById('sidebar-count').textContent = allTerms.length;
+    renderTerms(allTerms);
+    renderCategoryStats(allTerms);
+    populateCategoryFilter(allTerms);
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+function renderCategoryStats(terms) {
+  const counts = {};
+  terms.forEach(t => {
+    const cat = t.category || '其他';
+    counts[cat] = (counts[cat] || 0) + 1;
+  });
+  const container = document.getElementById('category-stats');
+  const topCats = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  container.innerHTML = `
+    <div class="stat-card"><div class="s-label">术语总数</div><div class="s-val">${terms.length}</div><div class="s-desc">条专业术语</div></div>
+    ${topCats.map(([cat, cnt]) => `
+      <div class="stat-card">
+        <div class="s-label">${cat}</div>
+        <div class="s-val">${cnt}</div>
+        <div class="s-desc">条术语</div>
+      </div>`).join('')}`;
+}
+
+function populateCategoryFilter(terms) {
+  const cats = ['', ...new Set(terms.map(t => t.category || '').filter(Boolean))].sort();
+  const sel = document.getElementById('cat-filter');
+  const current = sel.value;
+  sel.innerHTML = `<option value="">全部分类</option>` +
+    cats.filter(c => c).map(c => `<option value="${c}" ${c === current ? 'selected' : ''}>${c}</option>`).join('');
+}
+
+function renderTerms(terms) {
+  const tbody = document.getElementById('terms-tbody');
+  const empty = document.getElementById('terms-empty');
+  const countLabel = document.getElementById('terms-count-label');
+
+  if (!terms.length) {
+    tbody.innerHTML = '';
+    empty.style.display = 'block';
+    countLabel.textContent = '';
+    return;
+  }
+  empty.style.display = 'none';
+  countLabel.textContent = `共 ${terms.length} 条术语`;
+
+  tbody.innerHTML = terms.map(t => `
+    <tr>
+      <td style="color:var(--text-muted); width:50px;">${t.id}</td>
+      <td><strong>${escHtml(t.zh)}</strong></td>
+      <td>${escHtml(t.en)}</td>
+      <td><span class="category-tag cat-${t.category}">${t.category || '-'}</span></td>
+      <td style="color:var(--text-muted); font-size:12px;">${escHtml(t.source || '')}</td>
+      <td>
+        <button class="btn btn-outline btn-xs" onclick="openEditModal(${t.id})">编辑</button>
+        <button class="btn btn-danger btn-xs" style="margin-left:4px;" onclick="deleteTerm(${t.id})">删除</button>
+      </td>
+    </tr>`).join('');
+}
+
+function searchTerms() {
+  applyFilters();
+}
+
+function filterTerms() {
+  applyFilters();
+}
+
+function applyFilters() {
+  const kw = document.getElementById('term-search').value.toLowerCase();
+  const cat = document.getElementById('cat-filter').value;
+  let filtered = allTerms;
+  if (kw) filtered = filtered.filter(t => t.zh.toLowerCase().includes(kw) || t.en.toLowerCase().includes(kw));
+  if (cat) filtered = filtered.filter(t => t.category === cat);
+  renderTerms(filtered);
+}
+
+function openAddModal() {
+  document.getElementById('modal-title').textContent = '新增术语';
+  document.getElementById('modal-id').value = '';
+  document.getElementById('modal-zh').value = '';
+  document.getElementById('modal-en').value = '';
+  document.getElementById('modal-category').value = '结构件';
+  document.getElementById('modal-footer-msg').style.display = 'none';
+  document.getElementById('term-modal').classList.add('open');
+}
+
+function openEditModal(id) {
+  const term = allTerms.find(t => t.id === id);
+  if (!term) return;
+  document.getElementById('modal-title').textContent = '编辑术语';
+  document.getElementById('modal-id').value = id;
+  document.getElementById('modal-zh').value = term.zh;
+  document.getElementById('modal-en').value = term.en;
+  document.getElementById('modal-category').value = term.category || '结构件';
+  document.getElementById('modal-footer-msg').style.display = 'none';
+  document.getElementById('term-modal').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('term-modal').classList.remove('open');
+}
+
+async function saveTerm() {
+  const id = document.getElementById('modal-id').value;
+  const zh = document.getElementById('modal-zh').value.trim();
+  const en = document.getElementById('modal-en').value.trim();
+  const category = document.getElementById('modal-category').value;
+  const msgEl = document.getElementById('modal-footer-msg');
+
+  if (!zh || !en) {
+    msgEl.textContent = '中文和英文不能为空';
+    msgEl.style.display = 'block';
+    return;
+  }
+
+  const saveBtn = document.getElementById('save-btn');
+  saveBtn.disabled = true;
+
+  try {
+    let res, data;
+    if (id) {
+      res = await authFetch(`${API}/api/terms/${id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ zh, en, category })
+      });
+    } else {
+      res = await authFetch(`${API}/api/terms`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ zh, en, category })
+      });
+    }
+    data = await res.json();
+    if (data.success) {
+      closeModal();
+      await loadTerms();
+      toast(data.message, 'success');
+    } else {
+      msgEl.textContent = data.message;
+      msgEl.style.display = 'block';
+    }
+  } catch (e) {
+    msgEl.textContent = '操作失败，请检查服务';
+    msgEl.style.display = 'block';
+  }
+  saveBtn.disabled = false;
+}
+
+async function deleteTerm(id) {
+  if (!confirm('确定要删除这条术语吗？')) return;
+  try {
+    const res = await authFetch(`${API}/api/terms/${id}`, { method: 'DELETE' });
+    const data = await res.json();
+    if (data.success) {
+      await loadTerms();
+      toast(data.message, 'success');
+    } else {
+      toast(data.message, 'error');
+    }
+  } catch (e) {
+    toast('删除失败', 'error');
+  }
+}
+
+// ─── Batch Import ─────────────────────────────────────────
+
+// 当前待导入的文件数据（预览后暂存）
+let pendingImportTerms = [];
+
+function switchImportTab(tab) {
+  document.getElementById('panel-json').style.display = tab === 'json' ? 'block' : 'none';
+  document.getElementById('panel-file').style.display = tab === 'file' ? 'block' : 'none';
+  document.getElementById('tab-json').classList.toggle('active', tab === 'json');
+  document.getElementById('tab-file').classList.toggle('active', tab === 'file');
+  // 切换时隐藏预览
+  if (tab === 'file') {
+    // 保留预览，仅确保区域可见
+    document.getElementById('import-preview-area').style.display =
+      pendingImportTerms.length ? 'block' : 'none';
+  }
+}
+
+// JSON 导入（原有逻辑，函数名规范化）
+async function doJsonImport() {
+  const jsonStr = document.getElementById('import-json').value.trim();
+  let parsed;
+  try {
+    parsed = JSON.parse(jsonStr);
+  } catch (e) {
+    toast('JSON 格式错误，请检查语法', 'error');
+    return;
+  }
+
+  const btn = event.target;
+  btn.disabled = true;
+
+  const res = await authFetch(`${API}/api/terms/import`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(parsed)
+  });
+  const data = await res.json();
+
+  const resultEl = document.getElementById('import-result');
+  resultEl.style.display = 'block';
+  if (data.success) {
+    resultEl.innerHTML = `<div style="padding:12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;color:#166534;font-size:13px;">
+      ✅ ${data.message}${data.errors && data.errors.length ? `<br>⚠️ 跳过 ${data.errors.length} 条（已存在或格式错误）` : ''}
+    </div>`;
+    await loadTerms();
+  } else {
+    resultEl.innerHTML = `<div style="padding:12px;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;color:#991b1b;font-size:13px;">
+      ❌ 导入失败: ${data.message}
+    </div>`;
+  }
+  btn.disabled = false;
+}
+
+function loadImportTemplate() {
+  document.getElementById('import-json').value = JSON.stringify([
+    {"zh": "模仁", "en": "core insert", "category": "镶件"},
+    {"zh": "型腔", "en": "cavity", "category": "成型件"},
+    {"zh": "分型面", "en": "parting surface", "category": "结构件"},
+    {"zh": "浇口", "en": "gate", "category": "成型件"},
+    {"zh": "流道", "en": "runner", "category": "成型件"}
+  ], null, 2);
+}
+
+// ─── 文件导入 ──────────────────────────────────────────────
+
+function handleImportDragOver(e) {
+  e.preventDefault();
+  document.getElementById('import-upload-zone').classList.add('drag-over');
+}
+function handleImportDragLeave(e) {
+  document.getElementById('import-upload-zone').classList.remove('drag-over');
+}
+function handleImportDrop(e) {
+  e.preventDefault();
+  document.getElementById('import-upload-zone').classList.remove('drag-over');
+  if (e.dataTransfer.files.length) processImportFile(e.dataTransfer.files[0]);
+}
+
+function handleImportFileSelect(e) {
+  if (e.target.files.length) processImportFile(e.target.files[0]);
+}
+
+function processImportFile(file) {
+  const ext = file.name.split('.').pop().toLowerCase();
+  if (!['xlsx', 'csv'].includes(ext)) {
+    toast('仅支持 .xlsx 和 .csv 格式', 'error');
+    return;
+  }
+
+  // 显示文件信息
+  const size = file.size < 1024 * 1024
+    ? (file.size / 1024).toFixed(1) + ' KB'
+    : (file.size / 1024 / 1024).toFixed(1) + ' MB';
+  document.getElementById('import-file-info').innerHTML = `
+    <div class="file-item">
+      <span class="file-icon">${ext === 'xlsx' ? '📊' : '📋'}</span>
+      <div class="file-info">
+        <div class="file-name">${escHtml(file.name)}</div>
+        <div class="file-size">${size}</div>
+      </div>
+      <button class="btn btn-outline btn-xs" onclick="cancelFileImport(); document.getElementById('import-file-input').value='';">✕</button>
+    </div>`;
+  document.getElementById('import-file-info').style.display = 'block';
+
+  // 立即解析并预览
+  parseAndPreviewFile(file);
+}
+
+async function parseAndPreviewFile(file) {
+  const statusMsg = document.getElementById('import-status-msg');
+  statusMsg.textContent = '⏳ 正在解析文件...';
+  statusMsg.style.color = 'var(--text-muted)';
+
+  const formData = new FormData();
+  formData.append('file', file);
+
+  try {
+    const res = await authFetch(`${API}/api/terms/parse-file`, {
+      method: 'POST',
+      body: formData
+    });
+    const data = await res.json();
+
+    if (!data.success) {
+      // 解析失败
+      document.getElementById('import-preview-area').style.display = 'none';
+      const resultEl = document.getElementById('import-result');
+      resultEl.style.display = 'block';
+      resultEl.innerHTML = `<div style="padding:12px;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;color:#991b1b;font-size:13px; white-space:pre-wrap;">
+        ❌ ${data.message}
+      </div>`;
+      statusMsg.textContent = '';
+      return;
+    }
+
+    // 解析成功，显示预览
+    pendingImportTerms = data.preview || [];
+
+    document.getElementById('preview-count').textContent = data.total;
+    document.getElementById('preview-hint').textContent =
+      data.has_more ? `（仅显示前 50 条，共 ${data.total} 条）` : '';
+
+    const tbody = document.getElementById('preview-tbody');
+    tbody.innerHTML = pendingImportTerms.map((t, i) => `
+      <tr style="${i % 2 === 0 ? '' : 'background:#f8fafc;'}">
+        <td style="color:var(--text-muted);">${i + 1}</td>
+        <td><strong>${escHtml(t.zh)}</strong></td>
+        <td>${escHtml(t.en)}</td>
+        <td><span class="category-tag cat-${t.category}">${t.category || '-'}</span></td>
+      </tr>`).join('');
+
+    // 错误提示
+    const errorsEl = document.getElementById('preview-errors');
+    if (data.errors && data.errors.length) {
+      errorsEl.style.display = 'block';
+      errorsEl.innerHTML = `<div style="font-size:12px; background:#fff7ed; border:1px solid #fed7aa; border-radius:6px; padding:10px; color:#9a3412;">
+        ⚠️ 以下行将被跳过（已存在或格式错误）：<br>${data.errors.map(e => `&nbsp;&nbsp;· ${escHtml(e)}`).join('<br>')}
+      </div>`;
+    } else {
+      errorsEl.style.display = 'none';
+    }
+
+    document.getElementById('import-preview-area').style.display = 'block';
+    document.getElementById('import-result').style.display = 'none';
+    statusMsg.textContent = '';
+
+  } catch (e) {
+    toast('文件解析失败，请检查格式', 'error');
+    statusMsg.textContent = '';
+  }
+}
+
+async function confirmFileImport() {
+  if (!pendingImportTerms.length) {
+    toast('没有可导入的术语', 'error');
+    return;
+  }
+
+  const btn = document.getElementById('confirm-import-btn');
+  const statusMsg = document.getElementById('import-status-msg');
+  btn.disabled = true;
+  statusMsg.textContent = '⏳ 正在导入...';
+  statusMsg.style.color = 'var(--primary)';
+
+  try {
+    const res = await authFetch(`${API}/api/terms/import-file`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ terms: pendingImportTerms })
+    });
+    const data = await res.json();
+
+    const resultEl = document.getElementById('import-result');
+    resultEl.style.display = 'block';
+    if (data.success) {
+      const skipInfo = data.skipped && data.skipped.length
+        ? `<br>⚠️ 跳过 ${data.skipped.length} 条（已存在）` : '';
+      resultEl.innerHTML = `<div style="padding:12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;color:#166534;font-size:13px;">
+        ✅ ${data.message}${skipInfo}
+      </div>`;
+      pendingImportTerms = [];
+      document.getElementById('import-preview-area').style.display = 'none';
+      document.getElementById('import-file-info').style.display = 'none';
+      document.getElementById('import-file-input').value = '';
+      await loadTerms();
+    } else {
+      resultEl.innerHTML = `<div style="padding:12px;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;color:#991b1b;font-size:13px;">
+        ❌ 导入失败: ${data.message}
+      </div>`;
+    }
+  } catch (e) {
+    toast('导入失败', 'error');
+  }
+
+  btn.disabled = false;
+  statusMsg.textContent = '';
+}
+
+function cancelFileImport() {
+  pendingImportTerms = [];
+  document.getElementById('import-preview-area').style.display = 'none';
+  document.getElementById('import-result').style.display = 'none';
+  document.getElementById('import-file-info').style.display = 'none';
+  document.getElementById('import-file-input').value = '';
+  document.getElementById('import-status-msg').textContent = '';
+}
+
+// ─── Toast ────────────────────────────────────────────────
+function toast(msg, type = 'info') {
+  const c = document.getElementById('toast-container');
+  const t = document.createElement('div');
+  t.className = `toast ${type}`;
+  t.textContent = msg;
+  c.appendChild(t);
+  setTimeout(() => t.remove(), 3000);
+}
+
+function escHtml(str) {
+  return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// Close modal on overlay click
+document.getElementById('term-modal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+</script>
+</body>
+</html>

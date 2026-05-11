@@ -1,0 +1,15 @@
+# render.yaml - Render 自动化部署配置
+# 将此文件推送到 GitHub，Render 会自动检测并部署
+
+services:
+  - type: web
+    name: mold-translator
+    env: python
+    region: singapore          # 亚太区域，访问速度快
+    buildCommand: pip install -r requirements.txt
+    startCommand: python wsgi.py
+    healthCheckPath: /api/status
+    autoDeploy: true           # 推送到 main 分支自动部署
+
+    # 免费版会在闲置后休眠，首次访问会冷启动（约30秒），之后正常运行
+    plan: free

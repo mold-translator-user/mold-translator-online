@@ -1,0 +1,15 @@
+# 忽略本地临时文件（云端不保留）
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.session_key
+service_status.json
+
+# 忽略上传和输出文件（云端文件系统是临时的）
+uploads/
+outputs/
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
